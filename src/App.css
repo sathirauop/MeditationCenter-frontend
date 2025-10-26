@@ -1,0 +1,53 @@
+.coming-soon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+  padding: 2rem;
+}
+
+.coming-soon-content {
+  text-align: center;
+  color: white;
+  max-width: 800px;
+}
+
+.coming-soon-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.coming-soon-content h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  color: #fbbf24;
+}
+
+.coming-soon-content p {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.coming-soon-content .subtitle {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .coming-soon-content h1 {
+    font-size: 2rem;
+  }
+
+  .coming-soon-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .coming-soon-content p {
+    font-size: 1rem;
+  }
+}
